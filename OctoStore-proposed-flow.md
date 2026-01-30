@@ -1,5 +1,3 @@
-# OctoStore proposed flow
-
 1. [developer] includes ms-store-publish.json in repo
 2. [developer] can login to ms-octo.store to see status of their submission
 3. [OctoStore] scans GH for ms-store-publish.json
