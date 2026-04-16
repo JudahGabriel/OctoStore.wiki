@@ -19,3 +19,7 @@ At any time, developer can go [ms-octo.store/appsubmission/dashboard](https://ms
 15. [developer] On Publish page, he clicks "Done, check role"
 16. [OctoStore] Updates DB record with `DeveloperStep` = `AssignDeveloperRoleToOctoStore` and `Status` = `AwaitingReview`
 17. [OctoStore] navigates to page saying "Your submission is complete and is awaiting approval. Check the status of your app [link to status]. We'll also email you when your app is live in the Store."
+
+The publish page should look similar to Cloudflare's DNS update steps page:
+
+<img width="474" height="622" alt="image" src="https://github.com/user-attachments/assets/2d55ed33-ebd9-42e0-a371-85a496ecd189" />
