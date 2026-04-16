@@ -13,7 +13,7 @@
 11. [developer] Clicks [publish your app]. They're taken to an OctoStore page [I have a Partner Center account] / [create a new account]
 12. [developer] Clicks [create new account]. It opens in a new page and guides them through the account setup process (same as Rapid App Publish path).
 13. [developer] Clicks [I have a Partner Center account]. They put in their Partner Center account email address. OctoStore updates record in DB.
-14. [OctoStore admin][manual] Make app public, kick of app transfer to developer's partner center account. Update record in DB.
+14. [OctoStore admin][manual] Make app public, kick off app transfer to developer's partner center account. Update record in DB.
 15. [OctoStore admin][manual] After transfer, send email to ISV with link to their app live on the Store. Update record in DB.
 
 # Pushing new release from GitHub Releases to Store
