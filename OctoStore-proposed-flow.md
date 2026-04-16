@@ -10,7 +10,7 @@ At any time, developer can go [ms-octo.store/appsubmission/dashboard](https://ms
 6. [developer] Creates Partner Center account.
 7. [developer] Back to the OctoStore Publish page, he clicks `Login with existing Partner Center account` ->MSAL to login -> Updates page to show step 2 is complete.
 8. [OctoStore] Associates Partner Center account with GitHub user -> updates DB record to `DeveloperStep` = `LinkPartnerCenterAccount` and `PartnerCenterEmail` = [signed in email].
-9. [developer] On OctoStore Publish page, step 3 (add OctoStore to Partner Center) shows as incomplete. Sees instructions with link to add OctoStore Guest user and a `Done, check users` button. Developer clicks link to add guest user.
+9. [developer] On OctoStore Publish page, step 3 (add OctoStore to tenant) shows as incomplete. Sees instructions with link to [add OctoStore Guest user](https://admin.cloud.microsoft/?#/GuestUsers) and a `Done, check users` button. Developer clicks link to add guest user.
 10. [developer] Adds guest user for opensourceappsongithub@outlook.com
 11. [developer] On Publish page, he clicks `Done, check user`.
 12. [OctoStore] Updates DB record with `DeveloperStep` = `InviteOctoStoreToPartnerCenter`
