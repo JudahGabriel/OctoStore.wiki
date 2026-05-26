@@ -23,3 +23,5 @@ At any time, developer can go [ms-octo.store/appsubmission/dashboard](https://ms
 The publish page should look similar to Cloudflare's DNS update steps page:
 
 <img width="474" height="622" alt="image" src="https://github.com/user-attachments/assets/2d55ed33-ebd9-42e0-a371-85a496ecd189" />
+
+For setting up a new Partner Center account, we should use the new Store developer page: https://storedeveloper.microsoft.com
