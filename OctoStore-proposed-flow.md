@@ -23,7 +23,7 @@ At any time, developer can go [ms-octo.store/appsubmission/dashboard](https://ms
 19. [admin] Admin clicks Partner Center link in the email and submits the app on behalf of the developer manually. Admin goes to OctoStore admin page and inputs the product ID and clicks Save, which updates the product ID and PartnerCenterSubmissionDate of the app submission in the database.
 20. [OctoStore] Every hour, OctoStore scans app submissions with `Status` = `AwaitingPartnerCenterReview` and `LastPartnerCenterReviewEmailTime` < 12 hours ago. If one is found, email is sent to admin to check Partner Center review: "Action required: Check Partner Center review status for [app name]" with a link to Partner Center.
 21. [admin] Admin receives email, clicks link and checks for Partner Center approval. If Partner Center is approved, admin goes to OctoStore admin page and marks the app as approved. `DeveloperStep` = `Completed`, `Status` = `Published`. 
-22. OctoStore sends email to developer, "Congratulations: [app name] is live in the Microsoft Store", body contains a link to apps.microsoft.com/detail/[product id]".
+22. [OctoStore] sends email to developer, "Congratulations: [app name] is live in the Microsoft Store", body contains a link to apps.microsoft.com/detail/[product id]".
 
 The publish page should look similar to Cloudflare's DNS update steps page:
 
